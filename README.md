@@ -1,0 +1,2 @@
+# EduNotify
+Lecture Alert Frontend
